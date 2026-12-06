@@ -49,6 +49,7 @@ A list of tmux plugins.
 - [tmux-copytk](https://github.com/crispy1989/tmux-copy-toolkit) - Multi utility rapid copy toolkit.
 - [tmux-fastcopy](https://github.com/abhinav/tmux-fastcopy) - easymotion-style text copying
 - [tmux-yank](https://github.com/tmux-plugins/tmux-yank) - Plugin for copying to system clipboard. Works on MacOS, Linux and Cygwin.
+- [tmux-zeroshot](https://github.com/MikeClintonAI/tmux-zeroshot) - Rewrite tmux paste-buffer text via a floating display-popup with fzf lens selection and optional local Ollama.
 
 
 ## Navigation
