@@ -31,6 +31,7 @@ A list of tmux plugins.
 - [tmux-open](https://github.com/tmux-plugins/tmux-open) - Tmux key bindings for quick opening of a highlighted file or url.
 - [tmux-pane-focus](https://github.com/graemedavidson/tmux-pane-focus) - Resize panes on focus.
 - [tmux-power-zoom](https://github.com/jaclu/tmux-power-zoom) - Zoom pane to separate window, then unzoom it back into it's original location.
+- [tmux-procinfo](https://github.com/alopintsev/tmux-procinfo) - Show the active pane's foreground process state, CPU time and memory usage with Ctrl-T on Linux.
 - [tmux-sensible](https://github.com/tmux-plugins/tmux-sensible) - Basic tmux settings everyone can agree on.
 - [tmux-sidebar](https://github.com/tmux-plugins/tmux-sidebar) - A sidebar with the directory tree for the current path. Tries to make tmux more IDE like.
 - [tmux-tilit](https://github.com/2KAbhishek/tmux-tilit) - Brings tiling window manager features and intuitive keybindings to your tmux workflow.
