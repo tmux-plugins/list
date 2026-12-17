@@ -75,6 +75,7 @@ A list of tmux plugins.
 - [tmux-tea](https://github.com/2KAbhishek/tmux-tea) - Session manager with previews, integrations with tmuxinator, fzf, neovim and more.
 - [tmux-tpad](https://github.com/Subbeh/tmux-tpad) - A popup window session manager.
 - [tmux-update-display](https://github.com/lljbash/tmux-update-display) - When attaching to tmux session, update $DISPLAY for each tmux pane in that session.
+- [tmuxresume](https://github.com/Dev-Bilaspure/tmuxresume) - Saves tmux sessions automatically and restores them after a reboot. Also reopens closed windows and panes, and resumes Claude Code, Codex and OpenCode conversations.
 
 
 ## Status Bar
