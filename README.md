@@ -44,6 +44,7 @@ A list of tmux plugins.
 
 ## Copy Mode
 - [extrakto](https://github.com/laktak/extrakto) - Allows you to select text from your window by fuzzy matching it through a set of filters with fzf. Look ma, no mouse!
+- [flash.tmux](https://github.com/leo0o7/flash.tmux) - Label-based jumps across tmux panes in copy-mode, inspired by flash.nvim and leap.nvim.
 - [tmux-better-mouse-mode](https://github.com/NHDaly/tmux-better-mouse-mode) - Better mouse responsivity in tmux.
 - [tmux-copycat](https://github.com/tmux-plugins/tmux-copycat) - Enhances tmux search.
 - [tmux-copytk](https://github.com/crispy1989/tmux-copy-toolkit) - Multi utility rapid copy toolkit.
