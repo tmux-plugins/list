@@ -115,6 +115,7 @@ A list of tmux plugins.
 
 
 ## Themes
+- [atthis](https://github.com/kay-ki/atthis) - Light and dark theme with a neutral grey status bar and a petrol accent.
 - [catppuccin](https://github.com/catppuccin/tmux) - A soothing pastel theme for tmux.
 - [dracula](https://github.com/dracula/tmux) - 🧛🏻‍♂️ Dark theme for tmux
 - [tmux-colors-solarized](https://github.com/seebi/tmux-colors-solarized) - A solarized theme for tmux.
